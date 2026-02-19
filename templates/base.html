@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ resume.name }} | Portfolio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <h1>LK</h1>
+            <p>{{ resume.name }}</p>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}" class="{{ 'active' if request.path == '/' }}">Overview</a></li>
+            <li><a href="{{ url_for('about') }}" class="{{ 'active' if request.path == '/about' }}">About</a></li>
+            <li><a href="{{ url_for('education') }}"
+                    class="{{ 'active' if request.path == '/education' }}">Education</a></li>
+            <li><a href="{{ url_for('projects') }}" class="{{ 'active' if request.path == '/projects' }}">Projects</a>
+            </li>
+            <li><a href="{{ url_for('contact') }}" class="{{ 'active' if request.path == '/contact' }}">Contact</a></li>
+        </ul>
+    </aside>
+
+    <main class="main-content">
+        {% block content %}{% endblock %}
+        <div class="chat-widget">
+            <div class="chat-window" id="chatWindow">
+                <div class="chat-header">
+                    <span>Lalit's AI Assistant</span>
+                    <button id="closeChat"
+                        style="background:none; border:none; color:var(--text-muted); cursor:pointer;">&times;</button>
+                </div>
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message ai">Hi! I'm Lalit's AI assistant. Ask me anything about his projects, skills, or
+                        experience!</div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chatInput" placeholder="Type a message...">
+                    <button id="sendMessage">Send</button>
+                </div>
+            </div>
+            <div class="chat-bubble" id="chatBubble">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    style="color: var(--primary-bg);">
+                    <path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z" />
+                </svg>
+            </div>
+        </div>
+
+        <script src="{{ url_for('static', filename='js/chat.js') }}"></script>
+</body>
+
+</html>

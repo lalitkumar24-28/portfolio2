@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page-header">
+    <h2>About Me</h2>
+    <p>Professional background and technical skills.</p>
+</div>
+
+<div class="card" style="margin-bottom: 2rem;">
+    <h3>Who I Am</h3>
+    <p>{{ resume.summary }}</p>
+</div>
+
+<div class="grid">
+    <div class="card">
+        <h3>Technical Skills</h3>
+        <div style="margin-top: 1rem;">
+            {% for skill in resume.skills %}
+            <span class="badge">{{ skill }}</span>
+            {% endfor %}
+        </div>
+    </div>
+    <div class="card">
+        <h3>Languages</h3>
+        <div style="margin-top: 1rem;">
+            {% for lang in resume.languages %}
+            <span class="badge">{{ lang }}</span>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+{% endblock %}

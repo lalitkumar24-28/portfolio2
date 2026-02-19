@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page-header">
+    <h2>Education & Experience</h2>
+    <p>My academic path and work history.</p>
+</div>
+
+<div class="grid">
+    <div class="card">
+        <h3>Education</h3>
+        {% for edu in resume.education %}
+        <div style="margin-bottom: 1.5rem;">
+            <p><strong>{{ edu.school }}</strong></p>
+            <p>{{ edu.degree }}</p>
+            <p style="font-size: 0.875rem; color: var(--accent);">{{ edu.period }}</p>
+        </div>
+        {% endfor %}
+    </div>
+    <div class="card">
+        <h3>Experience</h3>
+        {% for exp in resume.experience %}
+        <div style="margin-bottom: 1.5rem;">
+            <p><strong>{{ exp.company }}</strong></p>
+            <p>{{ exp.role }}</p>
+            <p style="font-size: 0.875rem; color: var(--accent);">{{ exp.period }}</p>
+            <p style="margin-top: 0.5rem; font-size: 0.875rem;">{{ exp.description }}</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

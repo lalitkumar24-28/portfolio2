@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="page-header">
+    <h2>Projects</h2>
+    <p>Selection of my technical projects and contributions.</p>
+</div>
+
+<div class="grid">
+    {% for project in resume.projects %}
+    <div class="card">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+            <h3>{{ project.name }}</h3>
+            <span style="font-size: 0.75rem; color: var(--text-muted);">{{ project.period }}</span>
+        </div>
+        <p>{{ project.description }}</p>
+        <div style="margin-top: 1.5rem;">
+            <p
+                style="font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">
+                Tech Stack</p>
+            <div>
+                {% for tech in project.tech.split(',') %}
+                <span class="badge">{{ tech.strip() }}</span>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,54 @@
+Lalit Kumar 
+Professional Title 
+Short and engaging pitch about yourself. 
+subhamohanta02@gmail.com
+07853015114 
+Betnoti, Betnoti, India 
+SKILLS 
+python, 
+c++ 
+java 
+c 
+html 
+css 
+Skill 
+LANGUAGES 
+Hindi 
+Professional Working Proﬁciency 
+English 
+Full Professional Proﬁciency 
+INTERESTS 
+PLaying cricket 
+Reading Books 
+Interest 
+EDUCATION 
+Matriculation 
+SJ govt. High School ,Joginuagan 
+05/2020 - 05/2022
+, 
+ 
+Intermediate 
+MPC Junior College,Baripada 
+08/2022 - 08/2024
+, 
+ 
+Bachelor of Technology in computer science and Engineering 
+Nist University 
+WORK EXPERIENCE 
+Student developer 
+self learning and academic project 
+08/2024 - Presen
+, 
+ 
+PERSONAL PROJECTS 
+Task management App
+ (12/2025 - 01/2026)
+ 
+Built a full-stack Task Management application using MERN stack. 
+Implemented CRUD functionality for managing tasks. 
+Created REST APIs and connected them with a React frontend and used MongoDB for database
+management. 
+Tech Stack: MongoDB, Express.js, React, Node.js, JavaScript 
+ACHIEVEMENTS 
+Achievement Name 
+

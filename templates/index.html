@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+    <h1>Hello, I'm {{ resume.name }}</h1>
+    <p class="summary">{{ resume.summary }}</p>
+    <div class="contact-info">
+        <a href="mailto:{{ resume.email }}" class="contact-item">{{ resume.email }}</a>
+        <a href="tel:{{ resume.phone }}" class="contact-item">{{ resume.phone }}</a>
+    </div>
+</section>
+
+<div class="page-header">
+    <h2>Overview</h2>
+    <p>A quick look at my skills and recent work.</p>
+</div>
+
+<div class="grid">
+    <div class="card">
+        <h3>Skills</h3>
+        <div>
+            {% for skill in resume.skills[:6] %}
+            <span class="badge">{{ skill }}</span>
+            {% endfor %}
+            <a href="{{ url_for('about') }}" style="color: var(--accent); font-size: 0.875rem;">+ more</a>
+        </div>
+    </div>
+    <div class="card">
+        <h3>Education</h3>
+        <p><strong>{{ resume.education[0].school }}</strong></p>
+        <p>{{ resume.education[0].degree }}</p>
+        <p style="font-size: 0.875rem;">{{ resume.education[0].period }}</p>
+    </div>
+    <div class="card">
+        <h3>Latest Project</h3>
+        <p><strong>{{ resume.projects[0].name }}</strong></p>
+        <p>{{ resume.projects[0].description[:100] }}...</p>
+    </div>
+</div>
+{% endblock %}
